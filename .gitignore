@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+actiontrack-data.json
+actiontrack-data.json.tmp
